@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-socialresolve-desc": "BlueSpiceSocial ہستیاں کیتے حل سہولت",
+	"bs-socialresolve-status-resolved": "حل تھی ڳئے",
+	"bs-socialresolve-status-notresolved": "حل کائنی تھیا",
+	"bs-socialresolve-var-resolved": "حل حالت",
+	"apihelp-bs-socialresolve-tasks-summary": "ہستیاں دی حل حالت سودھݨ کیتے کم ݙیندی ہے",
+	"action-social-resolve": "اندراجاں دی حل حالت بدلو",
+	"right-social-resolve": "اندراجاں دی حل تھیوݨ دی حیثیت بدلو"
+}
